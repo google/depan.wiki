@@ -22,13 +22,12 @@ Use the `Tools/buildRelease.sh` script to complete an initial Maven build before
 
 Start Eclipse with a new workspace, and configure it with the following projects and settings.
 
-1. Ensure UTF-8, Unix line-endings (“\n”).
-2. Import only the projects `depan-luna-target`, `depan-osgi-library`, and `Tools` .
+1. Ensure UTF-8 character encoding and Unix line-endings (“\n”).
+2. Import only the three projects `depan-luna-target`, `depan-osgi-library`, and `Tools` .
 3. Open DepAn RCP Target (depan-luna-target.target) with Target Editor.
-4. Wait for it to Resolve Target Definitions
-5. Set as target platform
-6. Under preferences
-  1. Import `Depan.importorder` from `Tools/`.
-  2. Import `Depan.xml` from `Tools/` for source code conventions.
-7. Import all projects from depan repository.
+4. Press the Resolve Target Definitions button.  Wait a minute or so for Eclipse to finish its resolution.
+5. Set the imported and resolved DepAn RCP Target as the workspace's Target Platform.
+6. Under Preferences > Java > Code Style > Organize Imports, press Import... and load the `Depan.importorder` file from `Tools/` for import order management.
+7. Under Preferences > Java > Code Style > Formatter, press Import... and load the `Depan.xml` file from `Tools/` for source code conventions.
+8. Import all projects from depan repository.
   * Except Test projects.  If you import them accidentally, they can just be deleted from the workspace..
