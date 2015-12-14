@@ -4,7 +4,7 @@ If you are developing on Windows, ensure that Eclipse is configured to follow th
 
 ## Command Line Build
 
-Use the Tools/buildRelease.sh to complete an initial Maven build before starting Eclipse. This creates several library files that are necessary for DepAn integration with the Eclipse IDE.
+Use the `Tools/buildRelease.sh` script to complete an initial Maven build before starting Eclipse. This creates several library files that are necessary for DepAn integration with the Eclipse IDE.
 
 ## Configure Workspace
 
