@@ -2,6 +2,14 @@
 
 If you are developing on Windows, ensure that Eclipse is configured to follow the DepAn coding convention.  See [Windows Setup](https://github.com/google/depan/wiki/Quick-Build-Instructions)
 
+## Clone Repository
+
+The [DepAn git repository](https://github.com/google/depan) is hosted here, on GitHub.
+
+```
+git clone git@github.com:google/depan.git
+```
+
 ## Command Line Build
 
 Use the `Tools/buildRelease.sh` script to complete an initial Maven build before starting Eclipse. This creates several library files that are necessary for DepAn integration with the Eclipse IDE.
