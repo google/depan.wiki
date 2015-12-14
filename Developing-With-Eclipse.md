@@ -1,6 +1,10 @@
 # Developing with Eclipse
 
-If you are developing on Windows, ensure that Eclipse is configured to follow the DepAn coding convention.  See [Windows Setup](https://github.com/google/depan/wiki/Quick-Build-Instructions)
+If you are developing on Windows, ensure that Eclipse is configured to follow the DepAn coding convention.  See [Configuring Eclipse on Windows](https://github.com/google/depan/wiki/Configuring-Eclipse-on-Windows-for-DepAn-Development) for more details.
+
+## Development Environment
+
+DepAn development assumes a Unix-like environment.  This primarily means a `bash` shell, with Java 7 and Maven available on the path.  Windows-based developers will probably need to install Cygwin.  See [Configuring Eclipse on Windows](https://github.com/google/depan/wiki/Configuring-Eclipse-on-Windows-for-DepAn-Development) for more details.
 
 ## Clone Repository
 
