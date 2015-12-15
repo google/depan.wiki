@@ -1,7 +1,7 @@
 # Source Code Standards  
 _Coding Standards for the DepAn Project_
 
-**Introduction**
+## Introduction
 
 This page codifies the standards for source code layout in the DepAn project.
 
