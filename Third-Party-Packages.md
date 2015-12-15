@@ -9,13 +9,13 @@ Some DepAn plugins include plugin-specific third-party libraries. For example, t
 
 ## Third-Party Inventory
 
-DepAn currently uses the following third-party packages and versions.
-
 OSGi compliant packages include Gauva and Joda-Time.  This means the Maven distributed jars include the correct `Bundle-` properties in the `MANIFEST.MF` file.  These OSGi compliant packages are added to the Target Platform for the Workspace.
 
 Non-OSGi packages are re-bundled as embedded JAR files in an OSGi compliant wrapper.  These packages are available in the Eclipse Workspace only when their containing Eclipse project has been imported and is open in the Workspace.
 
-Third Party | Feature | Release Jar | Notes
+DepAn currently uses the following third-party packages and versions.
+
+Third Party Library | Feature | Release Jar | Notes
 -------- | -------- | -------- | --------
 Google Utility Libraries |  platform | guava-18.0.jar | OSGi compliant, part of Target Platform
 Joda Time | platform | joda-time-2.9.jar  | OSGi compliant, part of Target Platform
