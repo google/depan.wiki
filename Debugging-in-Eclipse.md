@@ -9,7 +9,7 @@ Fortunately, once a debuggable launch configuration is created, it tends to be s
 Using the PCE creates the basic launch configuration.  However, due to some unresolved configuration problems, the newly synthesized launch configuration will not start DepAn correctly.
 
 1. Using the Package Explorer, open the `depan-win64-release` project.
-2. Open the `DepAn-Wind64.product` definition file.
+2. Open the `DepAn-Win64.product` definition file.
 3. Use the `Launch an Eclipse application in debug mode`.
 
 This launch will fail, with output to the console about missing plug-ins.  Not a big problem, and it get fixed in the next step.
