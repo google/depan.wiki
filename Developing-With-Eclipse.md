@@ -31,4 +31,10 @@ Start Eclipse with a new workspace, and configure it with the following projects
 7. Under Preferences > Java > Code Style > Formatter, press Import... and load the `DepAn_codestyle.xml` file from `Tools/` for source code conventions.
 8. Under Preferences > Java > Code Style > Organize Imports, press Import... and load the `Depan.importorder` file from `Tools/` for import order management.
 9. Import all projects from depan repository.
-  * Except Test projects.  If you import them accidentally, they can just be deleted from the workspace..
+  * Except Test projects.  If you import them accidentally, they can just be deleted from the workspace.
+
+## First Build
+
+Once all the projects have been imported, a full build or a Maven update may be necessary.
+
+For the first build on an Eclipse installation, the m2e plugin will report errors about unrecognized packaging types (`eclipse-plugin`, etc.).  If this happens, use the Quick Fix option to install the Tycho m2e connector.
