@@ -22,7 +22,7 @@ Use the `Tools/buildRelease.sh` script to complete an initial Maven build before
 
 Start Eclipse with a new workspace, and configure it with the following projects and settings.
 
-1. Ensure UTF-8 character encoding and Unix line-endings (“\n”).
+1. Ensure UTF-8 character encoding and Unix line-endings (“\n”). These settings are within Preferences > Workspace.
 2. Import only the three projects `depan-luna-target`, `depan-osgi-library`, and `Tools` .
 3. Open DepAn RCP Target (depan-luna-target.target) with Target Editor.
 4. Press the Resolve Target Definitions button.  Wait a minute or so for Eclipse to finish its resolution.
